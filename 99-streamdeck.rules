@@ -1,0 +1,1 @@
+ACTION=="add", SUBSYSTEM=="usb", ATTRS{idVendor}=="__VID__", ATTRS{idProduct}=="__PID__", RUN+="/usr/local/bin/restart_opendeck.sh"
